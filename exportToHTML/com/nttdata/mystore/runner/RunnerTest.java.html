@@ -1,0 +1,35 @@
+<html>
+<head>
+<title>RunnerTest.java</title>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<style type="text/css">
+.s0 { color: #cf8e6d;}
+.s1 { color: #bcbec4;}
+.s2 { color: #bcbec4;}
+.s3 { color: #6aab73;}
+.s4 { color: #7a7e85;}
+</style>
+</head>
+<body bgcolor="#1e1f22">
+<table CELLSPACING=0 CELLPADDING=5 COLS=1 WIDTH="100%" BGCOLOR="#606060" >
+<tr><td><center>
+<font face="Arial, Helvetica" color="#000000">
+RunnerTest.java</font>
+</center></td></tr></table>
+<pre><span class="s0">package </span><span class="s1">com</span><span class="s2">.</span><span class="s1">nttdata</span><span class="s2">.</span><span class="s1">mystore</span><span class="s2">.</span><span class="s1">runner</span><span class="s2">;</span>
+
+<span class="s0">import </span><span class="s1">org</span><span class="s2">.</span><span class="s1">junit</span><span class="s2">.</span><span class="s1">runner</span><span class="s2">.</span><span class="s1">RunWith</span><span class="s2">;</span>
+<span class="s0">import </span><span class="s1">io</span><span class="s2">.</span><span class="s1">cucumber</span><span class="s2">.</span><span class="s1">junit</span><span class="s2">.</span><span class="s1">Cucumber</span><span class="s2">;</span>
+<span class="s0">import </span><span class="s1">io</span><span class="s2">.</span><span class="s1">cucumber</span><span class="s2">.</span><span class="s1">junit</span><span class="s2">.</span><span class="s1">CucumberOptions</span><span class="s2">;</span>
+
+<span class="s1">@RunWith</span><span class="s2">(</span><span class="s1">Cucumber</span><span class="s2">.</span><span class="s0">class</span><span class="s2">)</span>
+<span class="s1">@CucumberOptions</span><span class="s2">(</span>
+    <span class="s1">features </span><span class="s2">= </span><span class="s3">&quot;src/test/resources/features&quot;</span><span class="s2">, </span><span class="s4">// Ruta donde están mis archivos .feature</span>
+    <span class="s1">glue </span><span class="s2">= </span><span class="s3">&quot;com.nttdata.mystore.stepdefinitions&quot;</span><span class="s2">, </span><span class="s4">// Paquete donde están mis step definitions</span>
+    <span class="s1">plugin </span><span class="s2">= {</span><span class="s3">&quot;pretty&quot;</span><span class="s2">, </span><span class="s3">&quot;html:target/cucumber-reports.html&quot;</span><span class="s2">}, </span><span class="s4">// Reportes</span>
+    <span class="s1">monochrome </span><span class="s2">= </span><span class="s0">true </span><span class="s4">// Salida legible en consola</span>
+<span class="s2">)</span>
+<span class="s0">public class </span><span class="s1">RunnerTest </span><span class="s2">{</span>
+<span class="s2">}</span></pre>
+</body>
+</html>
