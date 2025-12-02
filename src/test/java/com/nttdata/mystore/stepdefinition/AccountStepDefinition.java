@@ -35,11 +35,11 @@ public class AccountStepDefinition {
 
     @And("lleno el formulario de creación de cuenta con datos válidos")
     public void lleno_el_formulario_de_creación_de_cuenta_con_datos_válidos() {
-        generatedEmail = "Andre" + System.currentTimeMillis() + "@test.com";
+        generatedEmail = "Pedro" + System.currentTimeMillis() + "@test.com";
 
         accountStepDefinition.seleccionarGenero("Mrs");
-        accountStepDefinition.typeNombre("Andre");
-        accountStepDefinition.typeApellido("Ricalde");
+        accountStepDefinition.typeNombre("Pedro");
+        accountStepDefinition.typeApellido("Huaman");
         accountStepDefinition.typeEmail(generatedEmail);
         accountStepDefinition.typePassword("@kricalde1");
         accountStepDefinition.typeFechaNacimiento("17/08/1997");
@@ -54,6 +54,6 @@ public class AccountStepDefinition {
 
     @Then("deberia ver mi usuario en la esquina superior derecha")
     public void validate_user_created_successfully() {
-        accountStepDefinition.validarNombreUsuario("Andre  Ricalde");
+        accountStepDefinition.validarNombreUsuario("Pedro Huaman");
     }
 }
